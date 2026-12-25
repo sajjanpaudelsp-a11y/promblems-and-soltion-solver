@@ -1,0 +1,6 @@
+{
+  "name": "ScholarLab",
+  "description": "Interactive study studio with live simulations, searchable formulas, practice quizzes, and step-by-step AI tutoring for Maths, Science, E-Science, and Optional Math.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
